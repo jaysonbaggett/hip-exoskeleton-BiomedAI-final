@@ -12,8 +12,6 @@ Dean D. Molinaro prepared the original dataset at the Georgia Institute of Techn
 * **Dataset.** Molinaro, D. (2024). *Estimating human joint moments unifies exoskeleton control and reduces user effort*. Dryad. [Dataset and original documentation](https://doi.org/10.5061/dryad.8kprr4xsv).
 * **Publication.** Molinaro, D. D., Kang, I., \& Young, A. J. (2024). Estimating human joint moments unifies exoskeleton control, reducing user effort. *Science Robotics*. [Article](https://doi.org/10.1126/scirobotics.adi8852).
 
-Dryad distributes the original data under the [CC0 1.0 public domain dedication](https://creativecommons.org/publicdomain/zero/1.0/). This dedication applies to the source data. The project code and report are separate works.
-
 ## What each stage does
 
 1. Preparation shuffles participants with seed 42 before assigning 12/4/4 to training, validation and testing. It processes sorted level-walking trials separately at 200 Hz. Each 40-sample window advances one sample and predicts the final right hip moment in N·m/kg. Each channel contributes its last value, mean, population SD, minimum, maximum and last minus first value. All configurations use identical valid windows. Only training data fit the Ridge scalers.
